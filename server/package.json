@@ -1,0 +1,16 @@
+{
+  "name": "crioulo-forro-openrouter-server",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Backend PT→Forro via OpenRouter (modelo free)",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.9",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.5"
+  }
+}

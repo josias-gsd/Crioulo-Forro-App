@@ -1,0 +1,17 @@
+# Abre o projecto dentro do Expo Go. Uso: runFlow com env EXPO_URL (ex.: exp://192.168.1.20:8081)
+# NÃO VERIFICADO: validar no teu telemóvel/emulador (ver references/expo-go.md).
+appId: host.exp.exponent
+---
+- launchApp:
+    clearState: false      # NÃO limpar o Expo Go (apagava a lista de projectos e a sessão)
+- openLink: ${EXPO_URL}
+# Menu de programador do Expo Go aparece na 1.ª abertura: fechar se existir
+- runFlow:
+    when:
+      visible: "Continue"
+    commands:
+      - tapOn: "Continue"
+- extendedWaitUntil:
+    visible:
+      id: "onboarding-root"   # ou "tab-home" se o utilizador já passou o onboarding
+    timeout: 90000            # 1.º bundle é lento

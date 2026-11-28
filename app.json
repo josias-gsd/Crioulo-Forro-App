@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Fla Fôlô",
+    "slug": "Crioulo-Forro-App",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Fla-Folo-Icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/Fla-Folo-Icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.josiasgentil.CriouloForroApp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "39883559-6fa3-4f52-b4d9-758fbdf969e9"
+      }
+    },
+    "scheme": "criouloforro",
+    "plugins": [
+      "expo-web-browser",
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": false,
+            "enableShrinkResourcesInReleaseBuilds": false
+          }
+        }
+      ],
+      "expo-audio"
+    ]
+  }
+}

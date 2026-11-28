@@ -1,0 +1,15 @@
+# Fumo mínimo no Expo Go: abre, passa o onboarding e chega às tabs.
+# Correr: maestro test -e EXPO_URL=exp://IP:8081 .maestro/smoke_expo_go.yaml
+# NÃO VERIFICADO. Os testID abaixo são PROPOSTAS: confirmar com check_testids.mjs.
+appId: host.exp.exponent
+tags: [offline, expo-go]
+---
+- runFlow:
+    file: subflows/open-in-expo-go.yaml
+    env:
+      EXPO_URL: ${EXPO_URL}
+- assertVisible:
+    id: "onboarding-root"
+- tapOn:
+    id: "onboarding-continue"
+- takeScreenshot: expo_go_after_first_step
